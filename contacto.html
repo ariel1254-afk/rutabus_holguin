@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>RutaBus - Contacto</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1e293b; }
+    header { background: #162436; color: white; padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #f58220; }
+    header h1 { margin: 0; font-size: 22px; }
+    header span { color: #f58220; }
+    nav a { color: #cbd5e1; text-decoration: none; margin-left: 20px; font-weight: bold; }
+    nav a.activo { color: white; }
+    main { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+    label { display: block; font-weight: bold; margin-top: 15px; margin-bottom: 5px; }
+    input, textarea { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 4px; box-sizing: border-box; }
+    button { background: #f58220; color: white; border: none; padding: 10px 25px; font-weight: bold; border-radius: 4px; cursor: pointer; margin-top: 15px; }
+    footer { background: #162436; color: #cbd5e1; text-align: center; padding: 12px; font-size: 12px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ruta<span>Bus</span></h1>
+    <nav>
+      <a href="index.html">Rutas</a>
+      <a href="horarios.html">Horarios</a>
+      <a href="contacto.html" class="activo">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Contáctanos</h2>
+    <p>Escríbenos si tienes dudas sobre las rutas.</p>
+    <form>
+      <label>Nombre</label>
+      <input type="text">
+      <label>Correo</label>
+      <input type="email">
+      <label>Mensaje</label>
+      <textarea rows="4"></textarea>
+      <button type="button">Enviar</button>
+    </form>
+  </main>
+  <footer>RutaBus · Prototipo del taller de Control de versiones</footer>
+</body>
+</html>
