@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>RutaBus - Rutas</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1e293b; }
+    header { background: #162436; color: white; padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #f58220; }
+    header h1 { margin: 0; font-size: 22px; }
+    header span { color: #f58220; }
+    nav a { color: #cbd5e1; text-decoration: none; margin-left: 20px; font-weight: bold; }
+    nav a.activo { color: white; }
+    main { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+    table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    th { background: #162436; color: white; text-align: left; padding: 12px; }
+    td { padding: 12px; border-bottom: 1px solid #e2e8f0; }
+    .ruta-nombre { color: #f58220; font-weight: bold; }
+    footer { background: #162436; color: #cbd5e1; text-align: center; padding: 12px; font-size: 12px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ruta<span>Bus</span></h1>
+    <nav>
+      <a href="index.html" class="activo">Rutas</a>
+      <a href="horarios.html">Horarios</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Horarios de los buses de la universidad</h2>
+    <p>Consulta la hora de salida y de llegada de cada ruta.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Ruta</th>
+          <th>Recorrido</th>
+          <th>Sale</th>
+          <th>Llega</th>
+          <th>Días</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="ruta-nombre">Ruta 1</td>
+          <td>Campus – Centro</td>
+          <td>06:30</td>
+          <td>07:15</td>
+          <td>Lunes a viernes</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+  <footer>RutaBus · Prototipo del taller de Control de versiones</footer>
+</body>
+</html>
